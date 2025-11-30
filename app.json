@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "ios": {
+      "infoPlist": {
+        "UIViewControllerBasedStatusBarAppearance": false
+      }
+    },
+    "android": {
+      "fullScreen": true,
+      "softwareKeyboardLayoutMode": "pan",
+      "androidStatusBar": {
+        "barStyle": "light-content",
+        "backgroundColor": "#212121",
+        "translucent": true
+      }
+    },
+    "plugins": [
+      [
+        "expo-screen-orientation",
+        {
+          "initialOrientation": "DEFAULT"
+        }
+      ],
+      [
+        "expo-navigation-bar",
+        {
+          "visibility": "hidden",
+          "behavior": "inset-swipe"
+        }
+      ]
+    ]
+  }
+}
